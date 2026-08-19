@@ -67,7 +67,7 @@ dependencies = [
     "tokenspeed-smg==1.4.1.post20260527",
     "tokenspeed-smg-grpc-proto==0.4.8.post20260527",
     "tokenspeed-smg-grpc-servicer==0.5.3.post20260527",
-    "torch==2.11.0",
+    "torch==2.13.0",
     "torchvision",
     "tqdm",
     "transformers==5.6.2",
